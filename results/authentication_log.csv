@@ -1,0 +1,5 @@
+timestamp,evse_id,ev_id,status,response_time_ms,message
+2026-11-23T15:31:04.395-06:00,EVSE-001,EV-001,accepted,14.085,EV is registered and may proceed
+2026-11-23T15:31:15.997-06:00,EVSE-001,EV-002,rejected,3.919,EV is not registered
+2026-11-23T15:31:32.963-06:00,EVSE-001,EV-003,rejected,16.605,EV is not registered
+2026-11-23T15:31:37.273-06:00,EVSE-001,EV-001,accepted,3.772,EV is registered and may proceed
